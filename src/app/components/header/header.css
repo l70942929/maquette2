@@ -1,0 +1,11 @@
+header{
+    height: 83px;/*hauteur fixe du header*/
+    background-color: #4F46E5;
+    color: white;
+    text-align: center;/*aignement horizontale du texte*/
+    display: flex;/*active febox pour centrer verticaement le texte*/
+    justify-content: center;/*centrage horizontal du texte*/
+    align-items: center;/*centrage vertical du texte*/
+    font-weight: bold;
+    font-size:2rem;
+}

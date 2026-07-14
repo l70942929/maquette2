@@ -1,0 +1,69 @@
+.container {
+    display: flex;
+}
+
+.nav{
+    flex: 1.5;
+}
+
+.article{
+    flex: 4;
+}
+
+
+.aside-container{
+    flex: 1;
+    display: block;
+    border: 2px solid orange;
+    color: white;
+}
+
+.container1{
+    display: flex;
+    flex-grow: 3;
+
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+    .container1{
+        display: flex;/*permet de mettre les éléments en colonne important*/ 
+        flex-direction: column;/*aignement vertical des éléments important*/
+        height: 100%;
+    }
+    
+    .container{
+        display: flex;/*permet de mettre les éléments en colonne important*/
+        flex-direction: row;/*aignement horizontal des éléments important*/
+        height: 550px;/*hauteur de la page*/
+    }
+    .nav{
+        width: 25%;
+    }
+
+    .article{
+        height: 35%;
+        width: 100%;
+    }
+
+    .aside-container{
+       flex-direction: column;
+       display: flex;
+       flex: 0 ;   /* largeur du aside */
+    }
+    
+}
+
+@media(max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+    .container1{
+        flex-direction: column;
+    }
+}
+
+    
+    
+
+
+

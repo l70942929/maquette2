@@ -1,0 +1,17 @@
+.aside-container{
+    display: flex;
+    flex-direction: column;/*permet de mettre les éléments en colonne*/
+    justify-content: space-between;
+    height: 100%;
+}
+
+app-aside{
+    display: block;
+    border: 2px solid orange;
+}
+
+
+@media(max-width: 600px) {
+    
+}
+
